@@ -1,0 +1,39 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "com.google.gms.google-services" // ✅ Firebase plugin
+    id "dev.flutter.flutter-gradle-plugin" // ✅ Flutter plugin
+}
+
+android {
+    namespace = "com.example.chess_game"
+    compileSdk = 35 // ✅ Required for Firebase compatibility
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId = "com.example.chess_game"
+        minSdk = 23 // ✅ UPDATED to meet firebase_auth's requirement
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug // 🔐 Replace with release config in production
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
