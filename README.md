@@ -1,16 +1,61 @@
-# chess_game
+♟️ Chess App
 
-A new Flutter project.
+A Flutter-based Chess game built with a clean UI and smooth gameplay.
+This app lets you play chess with a user-friendly interface, highlighting valid moves and handling all chess rules.
 
-## Getting Started
+🚀 Features
 
-This project is a starting point for a Flutter application.
+🎮 Playable chess game with all standard rules
 
-A few resources to get you started if this is your first Flutter project:
+✅ Valid move highlighting
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+♔ Check, Checkmate, and Stalemate detection
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🔄 Restart game option
+
+📱 Responsive design for Android and iOS
+
+🛠️ Tech Stack
+
+Flutter (Dart)
+
+Provider / State Management (if used)
+
+Custom Chess Logic Implementation
+
+📂 Project Structure
+lib/
+ ├── main.dart          # Entry point
+ ├── screens/           # UI screens
+ ├── widgets/           # Reusable UI components
+ └── models/            # Chess logic (board, pieces, moves)
+
+📸 Screenshots
+
+(I will add soon)
+
+▶️ How to Run
+
+Clone the repo:
+
+git clone https://github.com/Sajeelsahil1/Chess-App.git
+cd Chess-App
+
+
+Get dependencies:
+
+flutter pub get
+
+
+Run the app:
+
+flutter run
+
+🤝 Contributing
+
+Pull requests are welcome! If you’d like to improve the app, feel free to fork and submit changes.
+
+📄 License
+
+This project is licensed under the MIT License – see the LICENSE
+ file for details.
